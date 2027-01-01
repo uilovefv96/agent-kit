@@ -39,9 +39,10 @@ agent-kit/
 │   ├── global-core.md              # 通用全局铁律（反顺从、证据分级、交付纪律、2 轮熔断）
 │   ├── local-anchors.example.md    # 本机私有覆盖层模板（复制为 local-anchors.md，已忽略）
 │   └── orca-manager-prompt.md      # 多 Agent / Orca 总管通用 8 行系统提示词模板
-├── skills/                         # 4 个高复用通用 Skill（零业务耦合）
+├── skills/                         # 5 个高复用通用 Skill（零业务耦合）
 │   ├── tdd/SKILL.md
 │   ├── unslop/SKILL.md
+│   ├── adversarial-review/SKILL.md
 │   ├── clarify-scope/SKILL.md
 │   └── delivery-review/SKILL.md
 ├── templates/                      # 可直接拷进任何新项目的零依赖检测 4 件套
@@ -86,7 +87,7 @@ bash scripts/install-unix.sh
 
 安装脚本会：
 - 将 `rules/global-core.md`（+ 可选 `rules/local-anchors.md`）同步到 Antigravity 与 Codex 全局规则文件，并核对正文 SHA-256 一致；
-- 将 4 个通用 Skill 复制到对应 Skills 目录（不删除你原有的其他 Skill）；
+- 将 5 个通用 Skill 复制到对应 Skills 目录（不删除你原有的其他 Skill）；
 - 将 `templates/safety-guard.py` 复制到 hooks 目录，并提示接入方式。
 
 ### 3. 在新项目中接入「基础检测 4 件套」
