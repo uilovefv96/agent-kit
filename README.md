@@ -31,6 +31,7 @@
 
 ```text
 agent-kit/
+├── LICENSE                         # MIT 开源协议
 ├── README.md
 ├── docs/
 │   ├── README.md                   # 由 templates/docs-index.py 自动生成的索引表
@@ -45,7 +46,8 @@ agent-kit/
 │   ├── adversarial-review/SKILL.md
 │   ├── clarify-scope/SKILL.md
 │   └── delivery-review/SKILL.md
-├── templates/                      # 可直接拷进任何新项目的零依赖检测 4 件套
+├── templates/                      # 可直接拷进任何新项目的零依赖检测模板
+│   ├── AGENTS.project.example.md   # 新项目精简 AGENTS.md 填空模板（≤ 120 行）
 │   ├── pre-commit                  # 随 Git 提交的 hook 入口（配 core.hooksPath 生效）
 │   ├── pre-commit-guard.py         # 密钥 / 敏感文件 / 大文件 / 文档元数据提交守卫
 │   ├── docs-index.py               # 4 字段 Frontmatter 校验 + 自动生成 docs/README.md
